@@ -330,10 +330,3 @@ We collaborated to develop StockSense as a practical solution for smarter retail
 
 ---
 
-\<p align="center">
-&#x20; \<b>StockSense — Turning Sales Data into Smarter Inventory Decisions.\</b>
-\</p>
-
-\<p align="center">
-&#x20; Built with Python, data analytics and machine learning.
-\</p>
