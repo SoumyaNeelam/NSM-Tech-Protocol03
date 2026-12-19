@@ -1,0 +1,13 @@
+product_id,product_name,category,current_stock,lead_time_days,unit_cost,expiry_date
+P001,Rice 5kg,Groceries,42,10,329.13,
+P002,Wheat Flour 5kg,Groceries,35,7,106.11,
+P003,Cooking Oil 1L,Groceries,30,11,59.87,
+P004,Sugar 1kg,Groceries,24,14,277.86,
+P005,Milk 1L,Dairy,55,5,360.45,2027-01-24
+P006,Curd 500g,Dairy,32,8,272.71,2027-03-20
+P007,Butter 100g,Dairy,18,5,308.61,2027-01-19
+P008,Biscuits Pack,Packaged foods,38,2,272.82,
+P009,Instant Noodles,Packaged foods,44,13,156.48,
+P010,Tea 250g,Packaged foods,22,6,333.47,
+P011,Laundry Detergent 1kg,Household products,16,6,364.82,
+P012,Dish Soap 500ml,Household products,20,11,321.02,
