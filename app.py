@@ -733,6 +733,106 @@ elif page == "Purchase Planner":
                 "text/csv"
             )
 
+            st.divider()
+            st.subheader("Smart Replenishment Simulator")
+            st.caption(
+                "Test changes in customer demand and supplier delivery "
+                "time without modifying actual inventory."
+            )
+
+            st.write(f"Simulating: **{row['Product']}**")
+
+            col1, col2 = st.columns(2)
+
+            demand_change = col1.slider(
+                "Change in demand (%)",
+                min_value=-50,
+                max_value=100,
+                value=0,
+                step=10
+            )
+
+            simulated_lead = col2.slider(
+                "Supplier lead time (days)",
+                min_value=1,
+                max_value=30,
+                value=int(row["Lead Time"]),
+                key=f"sim_lead_{selected_id}"
+            )
+
+            base_forecast = run_forecast(
+                sales, selected_id, 30
+            )["forecast"]["predicted_units"].tolist()
+
+            simulated_forecast = [
+                v * (1 + demand_change / 100)
+                for v in base_forecast
+            ]
+
+            scenario = recommend_stock(
+                int(row["Current Stock"]),
+                simulated_lead,
+                simulated_forecast,
+                safety_days
+            )
+
+            comparison = pd.DataFrame({
+                "Parameter": [
+                    "Supplier lead time",
+                    "Lead-time demand",
+                    "Safety stock",
+                    "Reorder point",
+                    "Recommended purchase",
+                    "Inventory status"
+                ],
+                "Current Plan": [
+                    str(row["Lead Time"]),
+                    str(row["Lead-time Demand"]),
+                    str(row["Safety Stock"]),
+                    str(row["Reorder Point"]),
+                    str(row["Purchase Quantity"]),
+                    row["Status"]
+                ],
+                "Simulated Plan": [
+                    str(simulated_lead),
+                    str(scenario["lead_time_demand"]),
+                    str(scenario["safety_stock"]),
+                    str(scenario["reorder_point"]),
+                    str(scenario["recommended_purchase"]),
+                    scenario["status"]
+                ]
+            })
+
+            st.dataframe(comparison, hide_index=True)
+
+            difference = (
+                scenario["recommended_purchase"]
+                - int(row["Purchase Quantity"])
+            )
+
+            a, b, c = st.columns(3)
+
+            a.metric(
+                "Simulated Purchase",
+                f"{scenario['recommended_purchase']} units",
+                delta=f"{difference:+d} units",
+                delta_color="off"
+            )
+
+            b.metric(
+                "New Reorder Point",
+                scenario["reorder_point"]
+            )
+
+            c.metric(
+                "Inventory Status",
+                scenario["status"]
+            )
+
+            st.info(
+                "This is a hypothetical planning scenario. "
+                "No inventory or purchase records have been changed."
+            )
 
 st.divider()
 
