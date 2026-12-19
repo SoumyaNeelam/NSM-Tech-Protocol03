@@ -6,20 +6,14 @@
 
 StockSense is a data-driven retail inventory intelligence platform designed to help retailers make smarter inventory decisions. By combining historical sales analysis, machine learning-based demand forecasting and inventory optimization, StockSense aims to reduce stock-related inefficiencies and support better replenishment planning.
 
-\<p align="center">
-&#x20; \<img src="assets/stocksense-banner.png" alt="StockSense project banner" width="100%">
-\</p>
-
-\<p align="center">
-&#x20; \<b>Demand Forecasting | Inventory Intelligence | Predictive Analytics\</b>
-\</p>
+![StockSense Project Banner](assets/stocksense-banner.png)
 
 ## 🚀 Live Demo
 
 - *Live Application:* [Launch StockSense](https://stocksense-nsm-tech.streamlit.app)
 - *Demo Video:* [Watch Product Walkthrough](https://drive.google.com/file/d/1CHuhDbmobeNuNlHdGwhqMKyrKdvyRB03/view?usp=sharing)
 
----
+
 
 ## 1. The Problem
 
@@ -46,39 +40,40 @@ Our goal is to make predictive inventory intelligence more accessible and practi
 
 ## 3. Key Features
 
-\<p align="center">
-&#x20; \<img src="assets/demand-forecasting.png" width="46%" alt="Demand forecasting">
-&#x20; \<img src="assets/inventory-monitoring.png" width="46%" alt="Inventory monitoring">
-\</p>
+### 1. Demand Forecasting
 
-\<p align="center">
-&#x20; \<img src="assets/predictive-analytics.png" width="46%" alt="Predictive analytics">
-&#x20; \<img src="assets/smart-replenishment.png" width="46%" alt="Smart replenishment">
-\</p>
+![Demand Forecasting](assets/demand-forecasting.png)
 
-### Demand Forecasting
+Analyzes historical product sales and predicts future demand using statistical and machine learning approaches.
 
-Analyzes historical product sales and generates future demand predictions using statistical and machine learning approaches.
+---
 
-### Inventory Monitoring
+### 2. Inventory Monitoring
+
+![Inventory Monitoring](assets/inventory-monitoring.png)
 
 Helps track product stock information and inventory movements, including inward, outward and adjustment operations.
 
-### Predictive Analytics
+---
 
-Compares forecasting approaches using evaluation metrics to identify the more suitable model for individual products.
+### 3. Predictive Analytics
 
-### Inventory Optimization
+![Predictive Analytics](assets/predictive-analytics.png)
+
+Compares forecasting models using evaluation metrics to identify the more suitable model for individual products.
+
+---
+
+### 4. Smart Replenishment
+
+![Smart Replenishment](assets/smart-replenishment.png)
 
 Uses demand predictions and inventory information to support replenishment planning and identify products that may require restocking.
 
-*Note: The final dashboard screenshots should demonstrate the features that are actually operational in the submitted prototype.*
 
 ## 4. How StockSense Works
 
-\<p align="center">
-&#x20; \<img src="assets/stocksense-workflow\.png" alt="StockSense end-to-end workflow" width="100%">
-\</p>
+![StockSense Workflow](assets/stocksense-workflow.png)
 
 StockSense follows a structured workflow:
 
@@ -186,15 +181,36 @@ The following table presents the selected model and its holdout evaluation metri
 
 ## 8. Prototype Screenshots
 
-\<p align="center">   \<img src="assets/dashboard.png" width="90%" alt="StockSense main dashboard">   \<br>   \<i>StockSense dashboard\</i> \</p>
+### 1. Main Dashboard
 
-\<p align="center">   \<img src="assets/forecast-chart.png" width="90%" alt="Product demand forecasting chart">   \<br>   \<i>Product-level demand forecasting\</i> \</p>
+![StockSense Main Dashboard](assets/dashboard.png)
 
-\<p align="center">   \<img src="assets/inventory-dashboard.png" width="90%" alt="Inventory monitoring dashboard">   \<br>   \<i>Inventory monitoring and insights\</i> \</p>
+*StockSense main dashboard*
 
-\<p align="center">   \<img src="assets/replenishment.png" width="90%" alt="Inventory replenishment recommendations">   \<br>   \<i>Inventory replenishment insights\</i> \</p>
+---
 
-*Replace these image references with screenshots captured from the working prototype. Remove sections for screens that are not implemented.*
+### 2. Product Demand Forecasting
+
+![Product Demand Forecasting](assets/forecast-chart.png)
+
+*Product-level demand forecasting and model comparison*
+
+---
+
+### 3. Inventory Monitoring
+
+![Inventory Monitoring Dashboard](assets/inventory-dashboard.png)
+
+*Inventory monitoring and stock insights*
+
+---
+
+### 4. Replenishment Recommendations
+
+![Inventory Replenishment](assets/replenishment.png)
+
+*Inventory replenishment recommendations*
+
 
 ## 9. Project Structure
 
